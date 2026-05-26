@@ -25,14 +25,7 @@ public class Main {
                 System.out.println("Felicitation vous avez gagné");
                 break;
             }
-
         }
-
-
     }
-
-
-
-
 
 }
